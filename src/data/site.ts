@@ -85,7 +85,7 @@ export const projects: Project[] = [
     role: "Full-stack Developer",
     range: "2024",
     description:
-      "An AI-powered web app that analyzes media treatments and gives feedback for creative development. Next.js frontend, Flask backend, PostgreSQL and Redis.",
+      "An AI-powered web app that reviews media treatments for creative teams. Next.js frontend, Flask backend, PostgreSQL and Redis.",
   },
   {
     name: "SecureCop",

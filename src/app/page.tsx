@@ -32,9 +32,10 @@ export default async function Home() {
             . Before that I spent a few years at Microsoft working on Loop.
           </p>
           <p>
-            I care about frontend performance, automated testing, and developer
-            productivity. When I&apos;m not coding, I&apos;m probably playing
-            Counter-Strike, reading, cooking, or on a tennis court.
+            I work across the stack, from Java and Python services and data
+            pipelines to React frontends, and I like using production data to
+            decide what to build. When I&apos;m not coding, I&apos;m probably
+            playing Counter-Strike, reading, cooking, or on a tennis court.
           </p>
         </div>
         <ul className="mt-6 flex flex-wrap gap-y-2 text-sm">
