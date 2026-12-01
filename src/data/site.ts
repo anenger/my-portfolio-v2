@@ -6,6 +6,7 @@ export const site = {
   url: "https://www.anenger.com",
   location: "New York, NY",
   repo: "https://github.com/anenger/my-portfolio-v2",
+  gaMeasurementId: "G-9Y7BMCXF75",
 };
 
 export interface SocialLink {
