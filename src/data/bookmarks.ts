@@ -75,6 +75,10 @@ export const bookmarkGroups: BookmarkGroup[] = [
         url: "https://htmx.org/essays/when-to-use-hypermedia/",
       },
       {
+        title: "Yes, and...",
+        url: "https://htmx.org/essays/yes-and/",
+      },
+      {
         title: "7 Principles of Rich Web Applications",
         url: "https://rauchg.com/2014/7-principles-of-rich-web-applications",
       },
@@ -105,6 +109,11 @@ export const bookmarkGroups: BookmarkGroup[] = [
         url: "https://zachholman.com/talk/utc-is-enough-for-everyone-right",
       },
       { title: "Bug Blindness", url: "https://danluu.com/bug-blind/" },
+      {
+        title:
+          "How to Effectively Debug When You No Longer Understand the Code",
+        url: "https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b",
+      },
       {
         title: "On-Call Is Now Theatre",
         url: "https://boristane.com/blog/on-call-is-now-theatre/",
@@ -138,6 +147,16 @@ export const bookmarkGroups: BookmarkGroup[] = [
         title: "How I Code from the Gym",
         url: "https://stacktoheap.com/blog/2026/02/08/how-i-code-from-the-gym/",
       },
+      { title: "Pi 1.0", url: "https://earendil.com/posts/pi-1-0/" },
+      {
+        title: "AI Usage Generates a Fragile Codebase",
+        url: "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+      },
+      {
+        title:
+          "If Your Team Is Too Busy to Experiment with AI, You're Preparing Them to Be Replaced",
+        url: "https://ghuntley.com/replaced/",
+      },
     ],
   },
   {
@@ -154,6 +173,35 @@ export const bookmarkGroups: BookmarkGroup[] = [
       {
         title: "Software Developer Promotions: Getting to the Next Level",
         url: "https://blog.pragmaticengineer.com/software-engineering-promotions/",
+      },
+      {
+        title: "How I Influence Tech Company Politics as a Staff Engineer",
+        url: "https://www.seangoedecke.com/how-to-influence-politics/",
+      },
+      {
+        title: "Don't Diagnose Your Opponents",
+        url: "https://www.seangoedecke.com/dont-diagnose-your-opponents/",
+      },
+      {
+        title: "Salary Negotiation: Make More Money, Be More Valued",
+        url: "https://www.kalzumeus.com/2012/01/23/salary-negotiation/",
+      },
+      {
+        title: "Debit Cards as Financial Infrastructure",
+        url: "https://www.bitsaboutmoney.com/archive/debit-cards-are-hidden-financial-infrastructure/",
+      },
+      {
+        title: "BNPLs: Businesses Needing Provided Legibility",
+        url: "https://www.bitsaboutmoney.com/archive/buy-now-pay-later/",
+      },
+      { title: "How Things Win", url: "https://stephango.com/moats" },
+      {
+        title: "40 Questions to Ask Yourself Every Year",
+        url: "https://stephango.com/40-questions",
+      },
+      {
+        title: "Antidote to Slop: An Archive of Life-Changing Material",
+        url: "https://www.beautyofsaas.com/p/antidote-to-slop-an-archive-of-life",
       },
       {
         title: "How to Make Your First Open Source Contribution",
