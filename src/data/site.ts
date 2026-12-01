@@ -80,6 +80,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    name: "J. Patryce & Co",
+    url: "https://jpatryceandco.com/",
+    role: "Web Developer & IT Consultant",
+    range: "2019 – Present",
+    description:
+      "Rebuilt the firm's WordPress marketing site in Next.js, TypeScript, and Sanity CMS on Vercel, raising Lighthouse scores from the 60s–70s to 99–100 in every category. I also run their SEO, Google Ads, and day-to-day IT.",
+  },
+  {
     name: "Alto Visuals",
     url: "https://treatments-feedback.alto.site/",
     role: "Full-stack Developer",
@@ -93,14 +101,6 @@ export const projects: Project[] = [
     range: "2014 – 2021",
     description:
       "Node.js and Python automation for web scraping and inventory monitoring that generated over $1M in gross revenue.",
-  },
-  {
-    name: "J. Patryce & Co",
-    url: "https://jpatryceandco.com/",
-    role: "IT Consultant",
-    range: "2019 – Present",
-    description:
-      "Ad-hoc IT support and consulting. Migrated a legacy Dropbox file-sharing setup to Microsoft 365 OneDrive and manage email on Microsoft Exchange.",
   },
 ];
 
