@@ -5,7 +5,7 @@ import { getPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "Notes on software engineering, tools, and whatever else.",
+  description: "Notes on life, coding, travel, and my interests",
 };
 
 export default async function BlogPage() {
@@ -17,7 +17,7 @@ export default async function BlogPage() {
         Blog
       </h1>
       <p className="text-muted mt-3 mb-12">
-        Notes on software engineering, tools, and whatever else.
+        Notes on life, coding, travel, and my interests
       </p>
       <PostList posts={posts} />
     </section>
